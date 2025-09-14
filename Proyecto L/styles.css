@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  font-size: 5px;
+  background-image: url(https://www.shutterstock.com/image-vector/colorful-heart-doodles-love-seamless-600nw-1904849911.jpg);
+  background-size: contain;
+}
+
+header {
+  background: linear-gradient(#ffe4b5, #ffe4b5c6);
+  border: 6px solid black;
+  border-radius: 60px;
+  text-align: center;
+  padding: 20px;
+  margin: 20px auto;
+  width: 85%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+  text-align: center;
+  color: #ee0380;
+  font-size: 7em;
+  font-family: salsa;
+  text-shadow: 0 0 2px;
+}
+
+.introduccion {
+  font-weight: bold;
+  font-size: 5em;
+  font-family: salsa;
+  font-style: oblique;
+  text-align: center;
+}
+
+.BoxIntroduccion {
+  background: linear-gradient(#ffe4b5, #ffe4b5c6);
+  border-width: 10px;
+  border-color: black;
+  border-style: solid;
+  border-radius: 40px;
+  box-shadow: 0 10px 50px 10px #000;
+  text-shadow: 0 0 2px;
+  padding: 20px;
+  margin: 60px auto 20px auto;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+.BoxIntroduccion:nth-child(1) { animation-delay: 0.2s; }
+
+.titulo1 {
+  font-size: 30px;
+  color: #40007c;
+  font-family: salsa;
+  text-align: center;
+}
+
+.cositas {
+  font-family: salsa;
+  font-size: 4em;
+  font-weight: bold;
+  font-style: oblique;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.BoxIntroduccionC {
+  background: linear-gradient(#58e7e0f1, #7fd6d2);
+  width: 90%;
+  padding: 10px;
+  margin: 20px auto;
+  border: 8px solid black;
+  border-radius: 200px;
+  text-shadow: 0 0 2px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+  animation-delay: 0.4s;
+}
+
+.lista1 {
+  font-weight: bold;
+  font-style: oblique;
+  font-size: 4em;
+  font-family: salsa;
+}
+
+.Ositos {
+  padding-left: 180px;
+  filter: drop-shadow(0 0 10px #000);
+}
+
+.BoxListaC,
+.BoxFrases {
+  background: linear-gradient(#58e7e0, #58e7e0c4);
+  width: 45%;
+  min-height: 450px;
+  margin-top: 30px;
+  border: 7px solid black;
+  border-radius: 100px;
+  text-shadow: 0 0 2px;
+  padding: 20px;
+  box-sizing: border-box;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+.BoxListaC { animation-delay: 0.6s; }
+.BoxFrases { animation-delay: 0.8s; }
+
+.ContainerCositasFrases {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+}
+
+.BoxPromesas,
+.BoxSuenos {
+  background: linear-gradient(#f6c0ff, #d98efc);
+  width: 45%;
+  min-height: 350px;
+  margin-top: 30px;
+  border: 7px solid black;
+  border-radius: 80px;
+  text-shadow: 0 0 2px;
+  padding: 30px;
+  box-sizing: border-box;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+.BoxPromesas { animation-delay: 1s; }
+.BoxSuenos { animation-delay: 1.2s; }
+
+.ContainerPromesasSuenos {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+}
+
+.textoSecciones {
+  font-family: salsa;
+  font-size: 4em;
+  font-weight: bold;
+  font-style: oblique;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.BoxAniversario {
+  background: linear-gradient(#ffd1d1, #ff9b9b);
+  width: 90%;
+  margin: 60px auto;
+  border: 8px solid black;
+  border-radius: 80px;
+  text-align: center;
+  padding: 30px;
+  box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+  box-sizing: border-box;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+  animation-delay: 1.4s;
+}
+
+.tituloAniversario {
+  font-size: 7em;
+  font-family: salsa;
+  color: #ee0380;
+  margin-bottom: 30px;
+  text-shadow: 0 0 2px #000;
+  font-weight: bold; 
+}
+
+.textoAniversario {
+  font-size: 5em;
+  font-family: salsa;
+  font-style: oblique;
+  font-weight: bold;
+  line-height: 1.5;
+  text-align: center;
+  text-shadow: 0 0 2px #000;
+}
+
+.navbar {
+  background: linear-gradient(#ffe4b5, #ffe4b5c6);
+  border: 10px solid black;
+  border-radius: 80px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+  text-align: center;
+}
+
+.tituloNavbar {
+  font-family: salsa;
+  font-size: 7em;
+  color: #d1006c;
+  margin: 0 0 30px 0;
+  text-shadow: 0 0 2px #000;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  display: inline;
+}
+
+.navbar a {
+  font-family: salsa;
+  font-size: 5em;
+  font-weight: bold;
+  color: #80007c;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ee0380;
+  text-shadow: 0 0 10px #000;
+}
+
+.BoxIntroduccion, .BoxIntroduccionC, .BoxListaC, .BoxFrases, .BoxPromesas, .BoxSuenos, .BoxAniversario {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.BoxIntroduccion:hover, .BoxIntroduccionC:hover, .BoxListaC:hover, .BoxFrases:hover, .BoxPromesas:hover, .BoxSuenos:hover, .BoxAniversario:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 60px rgba(0,0,0,0.6);
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

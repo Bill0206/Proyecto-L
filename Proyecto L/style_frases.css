@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-size: 16px;
+    background-image: url(https://www.shutterstock.com/image-vector/colorful-heart-doodles-love-seamless-600nw-1904849911.jpg);
+    background-size: contain;
+    font-family: 'Salsa', cursive;
+  }
+  
+  header {
+    background: linear-gradient(#ffe4b5, #ffe4b5c6);
+    border: 6px solid black;
+    border-radius: 60px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    width: 85%;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  }
+  
+  header h1 {
+    margin: 0 0 10px 0;
+    color: #ee0380;
+    font-size: 2.2em;
+    text-shadow: 0 0 2px #000;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  nav ul li {
+    display: inline;
+  }
+  
+  nav a {
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #40007c;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  nav a:hover {
+    color: #ee0380;
+    text-shadow: 0 0 4px #000;
+  }
+  
+  .frases-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .frase {
+    background: linear-gradient(#ffb6c1e6, #ffc0cbf1);
+    border: 4px solid black;
+    border-radius: 50px;
+    padding: 25px;
+    width: 320px;
+    min-height: 180px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+    animation: aparecer 0.8s forwards;
+  }
+  
+  .frase:nth-child(1) { animation-delay: 0.2s; }
+  .frase:nth-child(2) { animation-delay: 0.4s; }
+  .frase:nth-child(3) { animation-delay: 0.6s; }
+  .frase:nth-child(4) { animation-delay: 0.8s; }
+  .frase:nth-child(5) { animation-delay: 1s; }
+  
+  .frase:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  }
+  
+  .frase h2 {
+    font-size: 1.4em;
+    color: #40007c;
+    margin-bottom: 10px;
+  }
+  
+  .frase p {
+    font-size: 1.1em;
+    font-style: oblique;
+    font-weight: bold;
+    line-height: 1.4;
+  }
+  
+  @keyframes aparecer {
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+  
+  .corazon {
+    font-size: 3em;
+    color: #ee0380;
+    text-align: center;
+    animation: latir 1s infinite;
+    margin: 20px 0;
+  }
+  
+  @keyframes latir {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.2); }
+  }
+  
+  .mensaje-final {
+    background: linear-gradient(#ffb6c1e6, #ffc0cbf1);
+    border: 4px solid black;
+    border-radius: 50px;
+    padding: 50px;
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: #40007c;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+    animation: latir-brillo 1s infinite alternate, aparecer 1s forwards;
+  }
+  
+  @keyframes latir-brillo {
+    0% { transform: scale(1); text-shadow: 0 0 2px #fff; }
+    50% { transform: scale(1.05); text-shadow: 0 0 15px #fff; }
+    100% { transform: scale(1); text-shadow: 0 0 2px #fff; }
+  }
+  
